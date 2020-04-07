@@ -1,0 +1,10 @@
+## Skills
+- Mining
+- Fishing
+- Woodcutting
+- Smithing
+- Fletching
+- Cooking
+- Melee
+- Ranged
+- Crafting
