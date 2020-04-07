@@ -6,7 +6,7 @@
 ## Icons (Raw)
 
 ## Character Models (5x)
-![Body-Template](https://user-images.githubusercontent.com/23352164/78712122-1ba79480-78e6-11ea-9b92-6480a4be90ac.png)
+![body](https://user-images.githubusercontent.com/23352164/78714584-2532fb80-78ea-11ea-9bf9-da14ba7f5833.png)
 
 ## Gear (5x)
 
