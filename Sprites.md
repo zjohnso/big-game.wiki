@@ -5,6 +5,8 @@
 ![copper_helm_raw](https://user-images.githubusercontent.com/23352164/78748634-82ef3400-793a-11ea-8d54-6266c6c7d8d7.png)
 ![steel_helm_raw](https://user-images.githubusercontent.com/23352164/78748997-512a9d00-793b-11ea-96c9-1c1c1279ac1a.png)
 ![black_helm_raw](https://user-images.githubusercontent.com/23352164/78749243-d910a700-793b-11ea-85b1-5d13fd7c2a97.png)
+![mithril_helm_raw](https://user-images.githubusercontent.com/23352164/78749637-a5824c80-793c-11ea-9675-8c2c7651f565.png)
+![adamant_helm_raw](https://user-images.githubusercontent.com/23352164/78749640-a74c1000-793c-11ea-83c6-482fad4432ad.png)
 ## Icons (Raw)
 
 ## Character Models (5x)
