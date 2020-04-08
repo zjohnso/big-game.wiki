@@ -8,6 +8,11 @@
 ![mithril_helm_raw](https://user-images.githubusercontent.com/23352164/78749637-a5824c80-793c-11ea-9675-8c2c7651f565.png)
 ![adamant_helm_raw](https://user-images.githubusercontent.com/23352164/78749640-a74c1000-793c-11ea-83c6-482fad4432ad.png)
 ![iron_chest_raw](https://user-images.githubusercontent.com/23352164/78750807-fc892100-793e-11ea-95a3-98c280ac83db.png)
+![copper_chest_raw](https://user-images.githubusercontent.com/23352164/78751814-e54b3300-7940-11ea-8b4f-746e195a85d5.png)
+![steel_chest_raw](https://user-images.githubusercontent.com/23352164/78751825-ea0fe700-7940-11ea-897d-b3c0620ad60b.png)
+![black_chest_raw](https://user-images.githubusercontent.com/23352164/78751831-ec724100-7940-11ea-9bfe-334ffe7523f2.png)
+![mithril_chest_raw](https://user-images.githubusercontent.com/23352164/78751841-ef6d3180-7940-11ea-8154-2c134d9ef047.png)
+![adamant_chest_raw](https://user-images.githubusercontent.com/23352164/78751849-f3994f00-7940-11ea-9b45-280e96b59251.png)
 ## Icons (Raw)
 
 ## Character Models (5x)
