@@ -8,4 +8,5 @@
 ![body](https://user-images.githubusercontent.com/23352164/78714584-2532fb80-78ea-11ea-9bf9-da14ba7f5833.png)
 ## Gear (5x)
 ![ironHelm5x](https://user-images.githubusercontent.com/23352164/78718596-92e22600-78f0-11ea-93c4-76284dbc05e2.png)
+![copper_helm_5x](https://user-images.githubusercontent.com/23352164/78748563-5804e000-793a-11ea-89d2-d9ab1ec629cb.png)
 ## Icons (5x)
