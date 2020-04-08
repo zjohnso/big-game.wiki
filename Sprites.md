@@ -18,4 +18,5 @@
 ![black_helm_5x](https://user-images.githubusercontent.com/23352164/78749198-c6966d80-793b-11ea-928d-cb845c982abb.png)
 ![mithril_helm_5x](https://user-images.githubusercontent.com/23352164/78749680-be8afd80-793c-11ea-96bb-9525204719c6.png)
 ![adamant_helm_5x](https://user-images.githubusercontent.com/23352164/78749681-bfbc2a80-793c-11ea-81a5-2e8d3e9f98d4.png)
+![iron_chest_5x](https://user-images.githubusercontent.com/23352164/78750751-e3807000-793e-11ea-983a-b51307566854.png)
 ## Icons (5x)
