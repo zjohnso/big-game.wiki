@@ -13,6 +13,12 @@
 ![black_chest_raw](https://user-images.githubusercontent.com/23352164/78751831-ec724100-7940-11ea-9bfe-334ffe7523f2.png)
 ![mithril_chest_raw](https://user-images.githubusercontent.com/23352164/78751841-ef6d3180-7940-11ea-8154-2c134d9ef047.png)
 ![adamant_chest_raw](https://user-images.githubusercontent.com/23352164/78751849-f3994f00-7940-11ea-9b45-280e96b59251.png)
+![iron_legs_raw](https://user-images.githubusercontent.com/23352164/78821894-317d8e00-79a8-11ea-8e6c-52bb2e3f11fe.png)
+![copper_legs_raw](https://user-images.githubusercontent.com/23352164/78821903-34787e80-79a8-11ea-89be-2690e17d5766.png)
+![steel_legs_raw](https://user-images.githubusercontent.com/23352164/78821910-36dad880-79a8-11ea-8482-ec8fa0163bc5.png)
+![black_legs_raw](https://user-images.githubusercontent.com/23352164/78821913-38a49c00-79a8-11ea-968c-66d1c1b70f74.png)
+![mithril_legs_raw](https://user-images.githubusercontent.com/23352164/78821923-3c382300-79a8-11ea-90e0-af45e2fe2d4f.png)
+![adamant_legs_raw](https://user-images.githubusercontent.com/23352164/78821933-3e9a7d00-79a8-11ea-9f2f-6a5028a30f5c.png)
 ## Icons (Raw)
 
 ## Character Models (5x)
