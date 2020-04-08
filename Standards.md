@@ -13,7 +13,7 @@
 - Naming Convention: material_slot_raw/5x.png (ie. iron_chest_raw.png for the sprite not scaled up 5x)
 
 ## Materials
-# Metal
+### Metal
 - Copper
 - Iron
 - Steel
