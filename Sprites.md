@@ -7,6 +7,7 @@
 ![black_helm_raw](https://user-images.githubusercontent.com/23352164/78749243-d910a700-793b-11ea-85b1-5d13fd7c2a97.png)
 ![mithril_helm_raw](https://user-images.githubusercontent.com/23352164/78749637-a5824c80-793c-11ea-9675-8c2c7651f565.png)
 ![adamant_helm_raw](https://user-images.githubusercontent.com/23352164/78749640-a74c1000-793c-11ea-83c6-482fad4432ad.png)
+![iron_chest_raw](https://user-images.githubusercontent.com/23352164/78750807-fc892100-793e-11ea-95a3-98c280ac83db.png)
 ## Icons (Raw)
 
 ## Character Models (5x)
