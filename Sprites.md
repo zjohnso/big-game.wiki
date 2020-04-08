@@ -16,4 +16,6 @@
 ![copper_helm_5x](https://user-images.githubusercontent.com/23352164/78748563-5804e000-793a-11ea-89d2-d9ab1ec629cb.png)
 ![steel_helm_5x](https://user-images.githubusercontent.com/23352164/78749040-69022100-793b-11ea-8882-d186afde9c7a.png)
 ![black_helm_5x](https://user-images.githubusercontent.com/23352164/78749198-c6966d80-793b-11ea-928d-cb845c982abb.png)
+![mithril_helm_5x](https://user-images.githubusercontent.com/23352164/78749680-be8afd80-793c-11ea-96bb-9525204719c6.png)
+![adamant_helm_5x](https://user-images.githubusercontent.com/23352164/78749681-bfbc2a80-793c-11ea-81a5-2e8d3e9f98d4.png)
 ## Icons (5x)
