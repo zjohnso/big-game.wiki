@@ -11,4 +11,5 @@
 ## Gear (5x)
 ![ironHelm5x](https://user-images.githubusercontent.com/23352164/78718596-92e22600-78f0-11ea-93c4-76284dbc05e2.png)
 ![copper_helm_5x](https://user-images.githubusercontent.com/23352164/78748563-5804e000-793a-11ea-89d2-d9ab1ec629cb.png)
+![steel_helm_5x](https://user-images.githubusercontent.com/23352164/78749040-69022100-793b-11ea-8882-d186afde9c7a.png)
 ## Icons (5x)
