@@ -3,6 +3,7 @@
 ## Gear (Raw)
 ![ironHelmRaw](https://user-images.githubusercontent.com/23352164/78718503-64fce180-78f0-11ea-9c80-ea00ed197f8c.png)
 ![copper_helm_raw](https://user-images.githubusercontent.com/23352164/78748634-82ef3400-793a-11ea-8d54-6266c6c7d8d7.png)
+![steel_helm_raw](https://user-images.githubusercontent.com/23352164/78748997-512a9d00-793b-11ea-96c9-1c1c1279ac1a.png)
 ## Icons (Raw)
 
 ## Character Models (5x)
