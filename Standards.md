@@ -4,6 +4,11 @@
 - height: 60
 - Export as .png with scale 5x
 
+## Icons
+- width: 16
+- height: 16
+- Export as .png with scale 2x
+
 ## Gear
 - Helmet
 - Chest
